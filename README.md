@@ -1,40 +1,27 @@
-<h1 align="center">Hi 👋, I'm v1rtuozz</h1>
+<h1 align="center"> Hi, I'm v1rtuoz! </h1>
 
 <p align="center">
-💻 Developer | Python • C# • PHP • JavaScript
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=800&color=00FF9C&center=true&vCenter=true&width=760&lines=Python+•+C%23+•+PHP+•+JavaScript;OSINT+•+Pentest+Enthusiast" />
 </p>
 
----
+```bash
+┌──(root㉿kali)-[~]
+└─$> whoami
+v1rtuozz
 
-### 👨‍💻 About Me
-- 🔹 Nickname: **v1rtuozz**
-- 🔹 I write code in **Python, C#, PHP, JavaScript**
-- 🔹 Always learning and building new things
+┌──(root㉿kali)-[~]
+└─$> cat 'profile.txt'
 
----
+Role: Developer / Security Enthusiast
+Specialization: OSINT, Pentesting, Automation
+Languages: Python, C#, PHP, JavaScript
 
-### 🛠️ Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cs,php,js" />
+┌──(root㉿kali)-[~]
+└─$> cat 'telegram.txt'
+
+Telegram: @wvrtz
+```
+<h2 align="center"> 🐍 CONTRIBUTION ACTIVITY </h1>
+<p align="center">
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
 </p>
-
----
-
-### 📫 Contact
-💬 Any difficulty — DM me on Telegram:  
-👉 **https://t.me/wvrtz**
-
----
-
-### ⚡ GitHub Stats
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=v1rtuozz&show_icons=true&theme=tokyonight" />
-</p>
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=v1rtuozz&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-⭐️ From **v1rtuozz**
